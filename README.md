@@ -2,7 +2,7 @@
 
 The product page for [TemenCAD](https://github.com/belteshazzar/TemenCAD), published at https://belteshazzar.github.io/TemenCAD-web/.
 
-The hero demo is real: the engine from the app package (`temencad` from GitHub) runs in a web worker on the page and builds the example scripts, shown with the app's own viewer. The catalogue section reads the live `index.json` from the [catalogue site](https://belteshazzar.github.io/TemenCAD-catalog/).
+The hero demo is real: the engine from the app package (the `temencad` release named in `package.json`, which carries the built core) runs in a web worker on the page and builds the example scripts, shown with the app's own viewer. The catalogue section reads the live `index.json` from the [catalogue site](https://belteshazzar.github.io/TemenCAD-catalog/).
 
 ```sh
 npm install

@@ -67,7 +67,7 @@ export function initDemo(root) {
     b.addEventListener('click', () => show(ex));
     tabs.appendChild(b);
   }
-  // Start the engine only when the demo scrolls into view (it is 1 MB of wasm).
+  // Start the engine only when the demo scrolls into view (it is 2.4 MB of wasm, under 1 MB compressed).
   const io = new IntersectionObserver((entries) => { if (entries.some((e) => e.isIntersecting)) { io.disconnect(); show(EXAMPLES[0]); } }, { rootMargin: '200px' });
   io.observe(root);
   code.innerHTML = highlight(EXAMPLES[0].code);
