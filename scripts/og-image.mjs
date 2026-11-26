@@ -6,11 +6,17 @@ import { colorHex } from 'temencad/src/export.js';
 import { renderThumbnail } from './render.mjs';
 import { EXAMPLES } from '../src/examples.js';
 
-const code = EXAMPLES.map((e) => e.code);
-// All four examples side by side
+// Where each example stands, as the camera sees it: [across (right is +), toward the viewer (+)] in mm. The tall vase is at the
+// back so it hides nothing. An example with no place stops the script: add it here.
+const PLACE = { vase: [4, -38], bracket: [-64, -18], knob: [66, -6], tag: [-24, 42], hook: [40, 32] };
+const missing = EXAMPLES.filter((e) => !PLACE[e.id]).map((e) => e.id);
+if (missing.length) throw new Error(`scripts/og-image.mjs has no place for: ${missing.join(', ')}`);
+// the camera looks from (8, 7, 10): across is (10, -8) on the plate, toward the viewer (8, 10)
+const onPlate = ([across, toward]) => [(10 * across + 8 * toward) / Math.hypot(8, 10), (-8 * across + 10 * toward) / Math.hypot(8, 10)];
+// Every example in one scene, each run in its own scope and moved to its place
 const script = `
 const parts = [];
-${code.map((c, i) => `{ const r = (() => { ${c.replace(/^\s*return\s+/m, 'return ')} })(); parts.push(...[r].flat().flatMap((x) => x instanceof Shape ? [x] : Object.values(x)).map((s) => s.translate(${[-48, 44, -40, 46][i]}, 0, ${[-32, -34, 34, 30][i]}))); }`).join('\n')}
+${EXAMPLES.map((e) => { const [x, z] = onPlate(PLACE[e.id]); return `{ const r = (() => { ${e.code} })(); parts.push(...[r].flat().flatMap((x) => x instanceof Shape ? [x] : Object.values(x)).map((s) => s.translate(${x.toFixed(2)}, 0, ${z.toFixed(2)}))); }`; }).join('\n')}
 return parts;
 `;
 const { meshes } = await buildProject(Project.fromScript(script));
