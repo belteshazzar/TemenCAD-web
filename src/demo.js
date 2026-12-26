@@ -2,7 +2,7 @@
  * Hero demo: a script on the left, the model it builds on the right, built by the real engine in a
  * worker and shown with the app's own viewer (slowly rotating).
  */
-import { Viewer } from 'temencad/src/viewer.js';
+import { Viewer } from 'nabucad/src/viewer.js';
 import { EXAMPLES } from './examples.js';
 
 const APP_URL = 'https://belteshazzar.github.io/NabuCAD/';

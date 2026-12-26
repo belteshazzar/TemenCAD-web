@@ -1,8 +1,8 @@
 /** Render public/og.png (1200×630, link previews) and public/hero.png (square, the hero card) from the demo examples. */
 import { writeFileSync } from 'node:fs';
-import { Project } from 'temencad/src/project.js';
-import { buildProject } from 'temencad/src/headless.js';
-import { colorHex } from 'temencad/src/export.js';
+import { Project } from 'nabucad/src/project.js';
+import { buildProject } from 'nabucad/src/headless.js';
+import { colorHex } from 'nabucad/src/export.js';
 import { renderThumbnail } from './render.mjs';
 import { EXAMPLES } from '../src/examples.js';
 

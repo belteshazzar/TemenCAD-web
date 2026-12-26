@@ -16,7 +16,7 @@ initDemo(document.getElementById('demo'));
       const a = document.createElement('a');
       a.className = 'card shape';
       a.href = `${CATALOG_URL}${p.package}`;
-      a.title = `Download ${p.name}.temen`;
+      a.title = `Download ${p.name}.nabu`;
       const img = document.createElement('img'); img.src = CATALOG_URL + p.thumb; img.alt = ''; img.loading = 'lazy';
       const h = document.createElement('h3'); h.textContent = p.title;
       const d = document.createElement('p'); d.textContent = p.description;

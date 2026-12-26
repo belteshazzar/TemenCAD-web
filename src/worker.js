@@ -3,8 +3,8 @@
  * the runner from the app package.
  * Same protocol as the app's worker: { type: 'run', id, files } -> { type: 'result' | 'error' }.
  */
-import coreWasmUrl from 'temencad/core/wasm/dist/temencore.wasm?url';
-import { initCore, runScriptCore } from 'temencad/src/core-runner.js';
+import coreWasmUrl from 'nabucad/core/wasm/dist/nabucore.wasm?url';
+import { initCore, runScriptCore } from 'nabucad/src/core-runner.js';
 
 const queue = [];
 let ready = false;
