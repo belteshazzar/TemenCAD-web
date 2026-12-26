@@ -5,7 +5,7 @@
 import { Viewer } from 'temencad/src/viewer.js';
 import { EXAMPLES } from './examples.js';
 
-const APP_URL = 'https://belteshazzar.github.io/TemenCAD/';
+const APP_URL = 'https://belteshazzar.github.io/NabuCAD/';
 
 /** Minimal JavaScript highlighter for the read-only code panel. */
 function highlight(code) {

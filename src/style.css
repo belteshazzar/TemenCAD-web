@@ -97,10 +97,10 @@ section { padding: 72px 0; }
 .demo-canvas { width: 100%; height: 100%; display: block; }
 @media (max-width: 860px) { .demo-panel { grid-template-columns: 1fr; } .demo-code { max-height: 260px; } }
 
-/* Temen */
-.temen { padding: 40px 0; }
-.temen blockquote { margin: 0 auto; max-width: 46rem; padding: 28px 32px; border-left: 4px solid var(--accent); background: var(--panel); border-radius: 0 var(--radius) var(--radius) 0; color: var(--muted); font-size: 1.05rem; }
-.temen blockquote p:last-child { margin: 0; color: var(--text); font-weight: 600; }
+/* Nabu */
+.nabu { padding: 40px 0; }
+.nabu blockquote { margin: 0 auto; max-width: 46rem; padding: 28px 32px; border-left: 4px solid var(--accent); background: var(--panel); border-radius: 0 var(--radius) var(--radius) 0; color: var(--muted); font-size: 1.05rem; }
+.nabu blockquote p:last-child { margin: 0; color: var(--text); font-weight: 600; }
 
 /* Features */
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }

@@ -1,9 +1,9 @@
 {
-  "name": "temencad-web",
+  "name": "nabucad-web",
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Product site for TemenCAD, with a live demo built by the real engine.",
+  "description": "Product site for NabuCAD, with a live demo built by the real engine.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -14,7 +14,7 @@
     "vite": "^8.3.6"
   },
   "dependencies": {
-    "temencad": "https://github.com/belteshazzar/TemenCAD/releases/download/v0.3.2/temencad-0.3.2.tgz",
+    "temencad": "https://github.com/belteshazzar/NabuCAD/releases/download/v0.3.2/temencad-0.3.2.tgz",
     "three": "^0.187.0"
   }
 }

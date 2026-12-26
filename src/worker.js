@@ -1,5 +1,5 @@
 /**
- * The real TemenCAD engine, for the live demo: the TemenCAD core (one wasm module, fonts included) and
+ * The real NabuCAD engine, for the live demo: the NabuCAD core (one wasm module, fonts included) and
  * the runner from the app package.
  * Same protocol as the app's worker: { type: 'run', id, files } -> { type: 'result' | 'error' }.
  */

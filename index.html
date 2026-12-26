@@ -3,11 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>TemenCAD — code-driven CAD for 3D printing</title>
-    <meta name="description" content="TemenCAD is a free, browser-based CAD where a short JavaScript script is the model. Watertight geometry, an AI assistant, shared shapes, and print-ready STL and 3MF export." />
-    <meta property="og:title" content="TemenCAD — code-driven CAD for 3D printing" />
+    <title>NabuCAD — code-driven CAD for 3D printing</title>
+    <meta name="description" content="NabuCAD is a free, browser-based CAD where a short JavaScript script is the model. Watertight geometry, an AI assistant, shared shapes, and print-ready STL and 3MF export." />
+    <meta property="og:title" content="NabuCAD — code-driven CAD for 3D printing" />
     <meta property="og:description" content="Describe parts in code. Print them. A free, browser-based CAD built on the Manifold kernel, with an assistant and a shared-shape catalogue." />
-    <meta property="og:image" content="https://belteshazzar.github.io/TemenCAD-web/og.png" />
+    <meta property="og:image" content="https://belteshazzar.github.io/NabuCAD-web/og.png" />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -16,19 +16,19 @@
   </head>
   <body>
     <header class="nav">
-      <a class="brand" href="#top" aria-label="TemenCAD">
+      <a class="brand" href="#top" aria-label="NabuCAD">
         <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0b6fcf"/><path d="M8 11h16M16 11v12" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>
-        <span>TemenCAD</span>
+        <span>NabuCAD</span>
       </a>
       <nav>
         <a href="#features">Features</a>
         <a href="#check">Checking</a>
         <a href="#catalogue">Catalogue</a>
         <a href="#start">Get started</a>
-        <a href="https://belteshazzar.github.io/TemenCAD/api.html" target="_blank" rel="noopener">API</a>
-        <a href="https://github.com/belteshazzar/TemenCAD" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://belteshazzar.github.io/NabuCAD/api.html" target="_blank" rel="noopener">API</a>
+        <a href="https://github.com/belteshazzar/NabuCAD" target="_blank" rel="noopener">GitHub</a>
       </nav>
-      <a class="btn primary" href="https://belteshazzar.github.io/TemenCAD/">Open the app</a>
+      <a class="btn primary" href="https://belteshazzar.github.io/NabuCAD/">Open the app</a>
     </header>
 
     <main id="top">
@@ -36,9 +36,9 @@
         <div class="hero-text">
           <p class="eyebrow">Free · open source · runs in your browser</p>
           <h1>Describe parts in code.<br />Print them.</h1>
-          <p class="lead">TemenCAD is a CAD for 3D printing where a short JavaScript script <em>is</em> the model. Change a number, the part rebuilds. Every result is a watertight solid, ready for your slicer.</p>
+          <p class="lead">NabuCAD is a CAD for 3D printing where a short JavaScript script <em>is</em> the model. Change a number, the part rebuilds. Every result is a watertight solid, ready for your slicer.</p>
           <div class="cta">
-            <a class="btn primary big" href="https://belteshazzar.github.io/TemenCAD/">Start modelling</a>
+            <a class="btn primary big" href="https://belteshazzar.github.io/NabuCAD/">Start modelling</a>
             <a class="btn ghost big" href="#demo">See it build</a>
           </div>
           <p class="fine">No account, no install. Your projects stay in your browser or in a file you keep.</p>
@@ -57,17 +57,17 @@
             <pre class="demo-code"></pre>
             <div class="demo-foot">
               <span class="demo-status muted"></span>
-              <a class="demo-open btn small" href="https://belteshazzar.github.io/TemenCAD/" target="_blank" rel="noopener">Open in TemenCAD ↗</a>
+              <a class="demo-open btn small" href="https://belteshazzar.github.io/NabuCAD/" target="_blank" rel="noopener">Open in NabuCAD ↗</a>
             </div>
           </div>
           <div class="demo-right"><canvas class="demo-canvas"></canvas></div>
         </div>
       </section>
 
-      <section class="temen reveal">
+      <section class="nabu reveal">
         <blockquote>
-          <p><strong>Temen</strong> (Sumerian 𒋼, Akkadian <em>temennu</em>) is the Babylonian word for a building's foundation: the levelled platform and the pegs that fixed its outline on the ground before the first brick was laid. A few measured points, and everything else is built out from them.</p>
-          <p>That is what a TemenCAD script is.</p>
+          <p><strong>Nabu</strong> is the ancient Mesopotamian god of writing and scribes. His emblem was the stylus, the tool that pressed cuneiform into clay.</p>
+          <p>In NabuCAD you write a model down, and it becomes a solid thing.</p>
         </blockquote>
       </section>
 
@@ -102,7 +102,7 @@
           <article class="card">
             <div class="icon">&gt;_</div>
             <h3>Headless, too</h3>
-            <p>The same engine runs in Node. <code>npx temencad model.js</code> builds a script or a <code>.temen</code> project to STL or 3MF in CI, renders labelled views to check, and reports the plate fit as an exit code.</p>
+            <p>The same engine runs in Node. <code>npx nabucad model.js</code> builds a script or a <code>.temen</code> project to STL or 3MF in CI, renders labelled views to check, and reports the plate fit as an exit code.</p>
           </article>
         </div>
       </section>
@@ -111,7 +111,7 @@
         <div class="api-text">
           <h2>A small API that reads like the part</h2>
           <p>Units are millimetres, Y is up, the build plate is y = 0. Every operation returns a new shape, nothing is mutated, and anything you return or <code>show()</code> becomes a named part.</p>
-          <a class="btn ghost" href="https://belteshazzar.github.io/TemenCAD/api.html" target="_blank" rel="noopener">Read the API reference</a>
+          <a class="btn ghost" href="https://belteshazzar.github.io/NabuCAD/api.html" target="_blank" rel="noopener">Read the API reference</a>
         </div>
 <pre class="api-code"><span class="c">// a lid that fits the box it came from</span>
 <span class="k">const</span> body = <span class="f">roundedBox</span>(<span class="n">60</span>, <span class="n">25</span>, <span class="n">40</span>, <span class="n">3</span>, { edges: <span class="s">'vertical'</span> }).<span class="f">onPlate</span>()
@@ -132,16 +132,16 @@
         </figure>
         <div class="check-cols">
 <pre class="api-code"><span class="c"># build, export, and render a sheet of views</span>
-npx temencad camera-plate.js -o plate.stl --png sheet.png --views iso,top,front,right
+npx nabucad camera-plate.js -o plate.stl --png sheet.png --views iso,top,front,right
 <span class="c"># cut it open to inspect the holes and the cable slot</span>
-npx temencad camera-plate.js --png cut.png --section z=9.5 --views iso,right</pre>
+npx nabucad camera-plate.js --png cut.png --section z=9.5 --views iso,right</pre>
 <pre class="api-code"><span class="c">// and let the build itself check the fit</span>
 <span class="k">const</span> camera = <span class="f">box</span>(<span class="n">25</span>, <span class="n">1.12</span>, <span class="n">23.86</span>).<span class="f">placeOn</span>(risers, <span class="s">'top'</span>);
 <span class="f">show</span>(camera, { ghost: <span class="k">true</span> });
 <span class="f">assert</span>(<span class="f">clearance</span>(plate, camera) &gt;= <span class="n">0.5</span>, <span class="s">'camera binds on the risers'</span>);
 <span class="f">assert</span>(!<span class="f">intersects</span>(cableSlot, risers));</pre>
         </div>
-        <p class="check-note muted">The same picture and the same checks are what the Assistant and command-line agents use to see their own work, so a design can be written, built and verified without a screen. <a href="https://belteshazzar.github.io/TemenCAD/api.txt">The API as plain text</a> and <a href="https://github.com/belteshazzar/TemenCAD/blob/main/AGENTS.md">AGENTS.md</a> are there for them.</p>
+        <p class="check-note muted">The same picture and the same checks are what the Assistant and command-line agents use to see their own work, so a design can be written, built and verified without a screen. <a href="https://belteshazzar.github.io/NabuCAD/api.txt">The API as plain text</a> and <a href="https://github.com/belteshazzar/NabuCAD/blob/main/AGENTS.md">AGENTS.md</a> are there for them.</p>
       </section>
 
       <section id="catalogue" class="catalogue reveal">
@@ -150,7 +150,7 @@ npx temencad camera-plate.js --png cut.png --section z=9.5 --views iso,right</pr
           <p class="muted">Hinges, clips, knobs, boxes. Parametric, reviewed, and copied into your project so they stay yours. Share your own from the app in one dialog.</p>
         </div>
         <div id="catalog-grid" class="grid shapes"><p class="muted">Loading the catalogue…</p></div>
-        <p class="center"><a class="btn ghost" href="https://belteshazzar.github.io/TemenCAD-catalog/" target="_blank" rel="noopener">Browse the catalogue</a></p>
+        <p class="center"><a class="btn ghost" href="https://belteshazzar.github.io/NabuCAD-catalog/" target="_blank" rel="noopener">Browse the catalogue</a></p>
       </section>
 
       <section id="start" class="start reveal">
@@ -161,17 +161,17 @@ npx temencad camera-plate.js --png cut.png --section z=9.5 --views iso,right</pr
           <li><span class="num">3</span><div><h3>Export and print</h3><p>Choose your plate, check the fit, export STL or 3MF, slice as usual.</p></div></li>
         </ol>
         <div class="cta center">
-          <a class="btn primary big" href="https://belteshazzar.github.io/TemenCAD/">Open TemenCAD</a>
+          <a class="btn primary big" href="https://belteshazzar.github.io/NabuCAD/">Open NabuCAD</a>
         </div>
         <pre class="cli"><span class="c"># or from a terminal</span>
-npx temencad model.js -o model.3mf --plate prusa-mk4
-npx temencad add parametric-hinge</pre>
+npx nabucad model.js -o model.3mf --plate prusa-mk4
+npx nabucad add parametric-hinge</pre>
       </section>
     </main>
 
     <footer>
-      <p>TemenCAD is open source under the BSD 2-Clause license. Built on Manifold, lamassu, Three.js and CodeMirror. © <span id="year"></span> Daniel Walton.</p>
-      <p><a href="https://github.com/belteshazzar/TemenCAD" target="_blank" rel="noopener">App</a> · <a href="https://github.com/belteshazzar/TemenCAD-catalog" target="_blank" rel="noopener">Catalogue</a> · <a href="https://github.com/belteshazzar/TemenCAD-web" target="_blank" rel="noopener">This site</a></p>
+      <p>NabuCAD is open source under the BSD 2-Clause license. Built on Manifold, lamassu, Three.js and CodeMirror. © <span id="year"></span> Daniel Walton.</p>
+      <p><a href="https://github.com/belteshazzar/NabuCAD" target="_blank" rel="noopener">App</a> · <a href="https://github.com/belteshazzar/NabuCAD-catalog" target="_blank" rel="noopener">Catalogue</a> · <a href="https://github.com/belteshazzar/NabuCAD-web" target="_blank" rel="noopener">This site</a></p>
     </footer>
     <script type="module" src="/src/main.js"></script>
   </body>

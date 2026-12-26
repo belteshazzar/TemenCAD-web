@@ -28,7 +28,7 @@ return knob.subtract(shaft.translate(0, 4.5, 0)).name('knob').color('#d3a6ff');`
     code: `// Raised lettering on a rounded tag with a lanyard slot
 const tag = roundedBox(64, 3, 22, 4, { edges: 'vertical' }).onPlate()
   .subtract(extrude(slot(6, 1.6).translate(-26, 0), 5).translate(0, -1, 0));
-const letters = text3d('TEMEN', { size: 11, height: 1.5, align: 'center', font: 'Nunito Bold' })
+const letters = text3d('NABU', { size: 11, height: 1.5, align: 'center', font: 'Nunito Bold' })
   .translate(4, 3, -4);
 return { tag: tag.color('#ffd27f'), letters: letters.color('#2b2b2b') };`,
   },
