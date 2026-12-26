@@ -1,7 +1,7 @@
 import './style.css';
 import { initDemo } from './demo.js';
 
-const CATALOG_URL = 'https://belteshazzar.github.io/TemenCAD-catalog/';
+const CATALOG_URL = 'https://belteshazzar.github.io/NabuCAD-catalog/';
 
 initDemo(document.getElementById('demo'));
 

@@ -25,8 +25,8 @@ jobs:
       - run: npm install
       - run: npm run build
         env:
-          # Project site lives at https://<user>.github.io/TemenCAD-web/
-          BASE_PATH: /TemenCAD-web/
+          # Project site lives at https://<user>.github.io/NabuCAD-web/
+          BASE_PATH: /NabuCAD-web/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

@@ -1,8 +1,8 @@
-# TemenCAD product site
+# NabuCAD product site
 
-The product page for [TemenCAD](https://github.com/belteshazzar/TemenCAD), published at https://belteshazzar.github.io/TemenCAD-web/.
+The product page for [NabuCAD](https://github.com/belteshazzar/NabuCAD), published at https://belteshazzar.github.io/NabuCAD-web/.
 
-The hero demo is real: the engine from the app package (the `temencad` release named in `package.json`, which carries the built core) runs in a web worker on the page and builds the example scripts, shown with the app's own viewer. The catalogue section reads the live `index.json` from the [catalogue site](https://belteshazzar.github.io/TemenCAD-catalog/).
+The hero demo is real: the engine from the app package (the release named in `package.json`, which carries the built core; releases up to 0.3.2 predate the rename from TemenCAD, so the package is still called `temencad`) runs in a web worker on the page and builds the example scripts, shown with the app's own viewer. The catalogue section reads the live `index.json` from the [catalogue site](https://belteshazzar.github.io/NabuCAD-catalog/).
 
 ```sh
 npm install
